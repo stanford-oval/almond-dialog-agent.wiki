@@ -12,7 +12,7 @@ Format: `{"special":"<special token>"}`.
 Special tokens are:
 
 - `tt:root.special.failed`: special token that indicates SEMPRE analysis has been bypassed for testing; Sabrina eats the message and does nothing
-- `tt:root.special.hello`: Sabrina says "Hi, <name>!"
+- `tt:root.special.hello`: Sabrina says "Hi, \<name\>!"
 - `tt:root.special.debug`: Sabrina outputs the name of the current dialog, and what she is expecting, if any
 - `tt:root.special.help`: Sabrina outputs some predefined help text
 - `tt:root.special.thankyou`, `tt:root.special.cool`, `tt:root.special.sorry`: Easter eggs that trigger canned responses from Sabrina
