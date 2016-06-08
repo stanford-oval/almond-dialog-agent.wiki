@@ -20,3 +20,8 @@ Resolves `<bla>` as a global name on ThingPedia, then offers a link to set up th
 
 - `<anything>`
 Fuzzy matches on app name/description on ThingPedia, reports top 5 results.
+
+### Create macro
+
+- `when say <something> then $ROOT`
+Associates `<something>` with the parse of $ROOT (which must be a sentence we understand), so that the user can use the short form to mean the long ones
