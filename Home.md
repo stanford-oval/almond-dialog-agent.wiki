@@ -2,7 +2,10 @@
 
 A Virtual Assistant for the Internet of Things.
 
-## Design Documents
+## Approved Designs
 
- - [[Sempre Intermediate Representation|SempreJSON]]
+ - [[Sempre-JSON-format]]
 
+## Proposed Designs
+
+ - [[Meta-operations-through-Sabrina]]
