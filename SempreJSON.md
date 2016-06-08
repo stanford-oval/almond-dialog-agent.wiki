@@ -33,7 +33,7 @@ Format: `{"action":{"name": "<action name>", "args": [<action argument>*] }}`
 
 `<action name>` is the string `tt:` followed by a ThingPedia kind (eg. `twitter` or `thermostat`) followed by an action name
 
-## Rule
+### Rule
 
 Format:
 
