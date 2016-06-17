@@ -54,7 +54,7 @@ Format: `{"name": "<argument name>", "type": "<value type>", "value": <value>, "
 
 ## Names
 
-Format: `{"name": {"id": "<name value>"}}
+Format: `{"name": {"id": "<name value>"}}`
 
 `<name value>` is usually a string that starts with tt: for ThingTalk types.
 
