@@ -29,17 +29,17 @@ Format: `{"answer":{"type": "<value type>", "value": <value> }}`
 
 ### Action
 
-Format: `{"action":{"name": "<action name>", "args": [<action argument>*] }}`
+Format: `{"action":{"name": <action name>, "args": [<action argument>*] }}`
 
-`<action name>` is the string `tt:` followed by a ThingPedia kind (eg. `twitter` or `thermostat`) followed by an action name
+`<action name>` is a json object with a string id as `tt:` followed by a ThingPedia kind (eg. `twitter` or `thermostat`) followed by an action name
 
 ### Rule
 
 Format:
 
     {"rule": {
-       "trigger": {"name": "<trigger name>", "args": [<trigger argument>*] },
-       "action": {"name": "<action name>", "args": [<action argument>*] }
+       "trigger": {"name": <trigger name>, "args": [<trigger argument>*] },
+       "action": {"name": <action name>, "args": [<action argument>*] }
      }
 
 `<trigger name>` follows the same structure as `<action name>`.
@@ -48,9 +48,15 @@ Format:
 
 Format: `{"name": "<argument name>", "type": "<value type>", "value": <value>, "operator": "<op>"}`
 
-`<argument name>` is the string `tt:param.` followed by an argument name of the trigger/action according to the schema definition (see <https://thingengine.stanford.edu/thingpedia/schemas/by-id/_type_>)
+`<argument name>` is a json object with a string id as `tt:param.` followed by an argument name of the trigger/action according to the schema definition (see <https://thingengine.stanford.edu/thingpedia/schemas/by-id/_type_>)
 
 `<op>` can be `is` for equality, `contains` for case insensitive substring matching, and `has` for array element membership.
+
+## Names
+
+Format: `{"name": {"id": "<name value>"}}
+
+`<name value>` is usually a string that starts with tt: for ThingTalk types.
 
 ## Values
 
