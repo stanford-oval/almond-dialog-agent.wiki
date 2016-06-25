@@ -5,10 +5,11 @@
 - Answer: a single value, as an answer to some Sabrina question
 - Action: a single action to be executed immediately
 - Rule: a single IFTTT rule
+- Command: a short phrase for Thingengine specific actions
 
 ### Special
 
-Format: `{"special":"<special token>"}`.
+Format: `{"special":{"id":"<special token>"}}`.
 Special tokens are:
 
 - `tt:root.special.failed`: special token that indicates SEMPRE analysis has been bypassed for testing; Sabrina eats the message and does nothing
@@ -43,6 +44,18 @@ Format:
      }
 
 `<trigger name>` follows the same structure as `<action name>`.
+
+## Commands
+
+Format: `{"command": {"type":"<command type>", "value":<command value>}`
+
+The following `<command type>` values are currently supported:
+
+- `List`: Value is {"value": "<listing>"} where the `<listing>` can be "generic", "devices", "commands", "queries"
+- `Discover`: Value is {"id": "<device>"} where the `<device>` is tt:device.<device name> which can be twitter, nest, slack, etc
+- `Help`: Value is {"value": "generic"} for generic information text or {"id": "<device>"} for a device specific help menu
+- `Configure`: Value is {"value": "<device>"}
+- `Action`: Value is similar to the action value explained above {"name": "<action name>", "args":[<action argument>*]}
 
 ## Arguments
 
