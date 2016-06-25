@@ -51,11 +51,11 @@ Format: `{"command": {"type":"<command type>", "value":<command value>}`
 
 The following `<command type>` values are currently supported:
 
-- `List`: Value is {"value": "<listing>"} where the `<listing>` can be "generic", "devices", "commands", "queries"
-- `Discover`: Value is {"id": "<device>"} where the `<device>` is tt:device.<device name> which can be twitter, nest, slack, etc
+- `List`: Value is {"value": `<listing>`} where the `<listing>` can be "generic", "devices", "commands", "queries"
+- `Discover`: Value is {"id": `<device>`} where the `<device>` is tt:device.<device name> which can be twitter, nest, slack, etc
 - `Help`: Value is {"value": "generic"} for generic information text or {"id": "<device>"} for a device specific help menu
-- `Configure`: Value is {"value": "<device>"}
-- `Action`: Value is similar to the action value explained above {"name": "<action name>", "args":[<action argument>*]}
+- `Configure`: Value is {"value": `<device>`}
+- `Action`: Value is similar to the action value explained above {"name": `<action name>`, "args":[`<action argument>`*]}
 
 ## Arguments
 
